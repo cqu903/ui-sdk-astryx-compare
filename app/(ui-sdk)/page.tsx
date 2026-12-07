@@ -528,6 +528,44 @@ export default function Home() {
             </AccordionItem>
           </Accordion>
         </Demo>
+
+        <Demo title="Data Table（新增对照 · 手搓）" note="无 Table 原语，语义化 table" full>
+          <table className="data-table" aria-label="投放序列月度数据">
+            <thead>
+              <tr>
+                <th scope="col">序列</th>
+                <th scope="col" className="num">本月花费</th>
+                <th scope="col" className="num">环比</th>
+                <th scope="col">状态</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>UAC 序列</td>
+                <td className="num">¥82,400</td>
+                <td className="num">+12.4%</td>
+                <td>进行中</td>
+              </tr>
+              <tr>
+                <td>Meta 序列</td>
+                <td className="num">¥64,120</td>
+                <td className="num">-3.2%</td>
+                <td>进行中</td>
+              </tr>
+              <tr>
+                <td>商店优化</td>
+                <td className="num">¥18,900</td>
+                <td className="num">+0.8%</td>
+                <td>已暂停</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="demo-note">
+            ui-sdk 无 Table 原语：静态对照为语义化 table + 品牌样式手搓；
+            排序、多选、虚拟滚动的可交互网格需按 APG grid 模式
+            基于 @ui-sdk/core 行为（createGridFocus 等）自建。
+          </p>
+        </Demo>
       </Section>
 
       <ToastRegion>

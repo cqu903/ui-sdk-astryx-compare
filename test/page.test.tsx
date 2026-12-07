@@ -92,3 +92,13 @@ test("an agent cannot delete the draft without a person", async () => {
   approve = true;
   expect((await agent.act(remove)).ok).toBe(true);
 });
+
+test("the data table renders the campaign rows", () => {
+  render(<Home />);
+
+  const table = screen.getByRole("table", { name: "投放序列月度数据" });
+  expect(within(table).getAllByRole("row")).toHaveLength(4);
+  expect(within(table).getByText("UAC 序列")).toBeTruthy();
+  expect(within(table).getByText("¥82,400")).toBeTruthy();
+  expect(within(table).getByText("已暂停")).toBeTruthy();
+});
