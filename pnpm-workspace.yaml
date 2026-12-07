@@ -1,0 +1,7 @@
+allowBuilds:
+  '@astryxdesign/cli': true
+  '@astryxdesign/core': true
+  esbuild: true
+permissions:
+  '@ui-sdk/core':
+    skills: true
