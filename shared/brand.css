@@ -2,7 +2,7 @@
    颜色只表达角色：结构、焦点、序列。
    消费方：
    - ui-sdk 侧：app/globals.css 的 --ui-* 映射层
-   - astryx 侧：app/astryx/theme.css 映射进主题变量
+   - astryx 侧：app/astryx/x-wallet-theme.ts 映射进主题变量
    --font-funnel / --font-data 由 app/layout.tsx 的 next/font 注入。 */
 :root {
   color-scheme: light;
