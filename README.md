@@ -1,4 +1,4 @@
-# ui-sdk-test · ui-sdk × Astryx 组件库选型评估
+# ui-sdk-astryx-compare · ui-sdk × Astryx 组件库选型评估
 
 在同一个 Next.js 应用里，用同一套品牌视觉把两个候选 React 组件库的组件画廊镜像并排呈现，用于对照**品牌还原成本、API 哲学、agent 集成方式**，为管理系统的组件库选型提供可运行、可对照的依据。
 
