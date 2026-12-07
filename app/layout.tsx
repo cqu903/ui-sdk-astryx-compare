@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Funnel_Display, JetBrains_Mono } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 
 const funnel = Funnel_Display({
@@ -25,7 +26,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="zh-CN"
       className={`${funnel.variable} ${jetbrains.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <nav className="lib-nav" aria-label="组件库切换">
+          <Link href="/">ui-sdk</Link>
+          <Link href="/astryx">astryx</Link>
+        </nav>
+        {children}
+      </body>
     </html>
   );
 }

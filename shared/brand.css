@@ -1,0 +1,23 @@
+/* X Wallet 月报视觉规范 —— 品牌唯一事实源。
+   颜色只表达角色：结构、焦点、序列。
+   消费方：
+   - ui-sdk 侧：app/globals.css 的 --ui-* 映射层
+   - astryx 侧：app/astryx/theme.css 映射进主题变量
+   --font-funnel / --font-data 由 app/layout.tsx 的 next/font 注入。 */
+:root {
+  color-scheme: light;
+
+  --purple: #7424f5;
+  --ink: #1a1a2e;
+  --muted: #6e6e80;
+  --surface: #f7f8fc;
+  --line: #e8e8ee;
+  --seq-1: #c9c9d4;
+  --seq-2: #8a8a9b;
+  --danger: #b42318;
+
+  --font-display-stack: var(--font-funnel), "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-sans-stack: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Noto Sans SC", system-ui, sans-serif;
+}

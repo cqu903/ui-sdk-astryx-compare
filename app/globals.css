@@ -1,25 +1,11 @@
 @layer ui-sdk;
 @import "tailwindcss";
 @import "@ui-sdk/core/web.css" layer(components);
+@import "../shared/brand.css";
 
 :root {
-  color-scheme: light;
-
-  /* X Wallet 月报视觉规范：颜色只表达角色 —— 结构、焦点、序列。 */
-  --purple: #7424f5;
-  --ink: #1a1a2e;
-  --muted: #6e6e80;
-  --surface: #f7f8fc;
-  --line: #e8e8ee;
-  --seq-1: #c9c9d4;
-  --seq-2: #8a8a9b;
-  --danger: #b42318;
-
-  --font-display-stack: var(--font-funnel), "PingFang SC", "Hiragino Sans GB",
-    "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --font-sans-stack: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
-    "Noto Sans SC", system-ui, sans-serif;
-
+  /* --ui-* 映射层：ui-sdk 消费品牌变量的唯一入口。
+     原始品牌变量与字体栈见 shared/brand.css。 */
   --ui-background: #ffffff;
   --ui-foreground: var(--ink);
   --ui-muted: var(--surface);
@@ -279,9 +265,37 @@ body {
   font-size: 0.6875rem;
 }
 
+/* 顶栏：库切换。两个画廊共用一个根布局，靠它来回对照。 */
+.lib-nav {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 40px 0;
+}
+
+.lib-nav a {
+  color: var(--muted);
+  font-family: var(--ui-font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.lib-nav a:hover {
+  color: var(--purple);
+}
+
 @media (max-width: 860px) {
   .page {
     padding: 40px 20px 72px;
+  }
+
+  .lib-nav {
+    padding: 16px 20px 0;
   }
 
   .demo-grid {
